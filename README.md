@@ -7,7 +7,7 @@ A collection of practical SQL projects using **MySQL** to explore business data,
 ## Projects
 
 **01. Monthly Revenue Trend**
-- Analyzes monthly revenue from delivered orders and compares it with the previous month using `LAG()`.
+- Analyzes monthly revenue from delivered orders and compares it with the previous month.
 
 **02. Customer Analysis by Channel**
 - Examines customer activity, repeat customers, and revenue across different sales channels.
